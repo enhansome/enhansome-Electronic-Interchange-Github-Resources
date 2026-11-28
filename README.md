@@ -8,7 +8,7 @@ List of EDI Github Resources. Pull Requests are Welcome!
 
 ### Java
 
-* [smooks/smooks](https://github.com/smooks/smooks) ⭐ 422 | 🐛 35 | 🌐 Java | 📅 2025-11-24 - An extensible Java framework for building XML and non-XML (CSV, EDI, Java, etc...) streaming applications
+* [smooks/smooks](https://github.com/smooks/smooks) ⭐ 421 | 🐛 35 | 🌐 Java | 📅 2025-11-24 - An extensible Java framework for building XML and non-XML (CSV, EDI, Java, etc...) streaming applications
 * [xlate/staedi](https://github.com/xlate/staedi) ⭐ 156 | 🐛 11 | 🌐 Java | 📅 2026-11-23 - General X12/EDIFACT stream reader and writer with support for validation of standards with optional schema customizations (i.e. implementation guides)
 * [ballerina-platform/edi-tools](https://github.com/ballerina-platform/edi-tools) ⭐ 113 | 🐛 1 | 🌐 Ballerina | 📅 2026-09-15 - This library provides the functionality required to process EDI files and implement EDI integrations.
 * [BerryWorksSoftware/edi-json](https://github.com/BerryWorksSoftware/edi-json) ⭐ 110 | 🐛 14 | 🌐 Java | 📅 2026-09-16 - Serializing EDI as JSON
@@ -52,11 +52,11 @@ List of EDI Github Resources. Pull Requests are Welcome!
 * [dlumpp/x12-patient-faker](https://github.com/dlumpp/x12-patient-faker) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-17 - Generates test patient data in HIPAA X12 format
 * [parcelLab/edi-iftmin](https://github.com/parcelLab/edi-iftmin) ⚠️ Archived - Parsing EDI IFTMIN and IFTSTA messages properly. Yes, EDI. You're welcome.
 * [jinger89/era](https://github.com/jinger89/era) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2025-05-20 - Extremely basic X12 835 file parser
-* [cosyte/x12](https://github.com/cosyte/x12) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-12 - ASC X12 healthcare EDI parser, serializer and builder for Node.js and TypeScript. Covers the 005010 transaction sets adopted under HIPAA and keeps every amount in exact decimal arithmetic.
+* [cosyte/x12](https://github.com/cosyte/x12) ⭐ 5 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28 - ASC X12 healthcare EDI parser, serializer and builder for Node.js and TypeScript. Covers the 005010 transaction sets adopted under HIPAA and keeps every amount in exact decimal arithmetic.
 
 ### Ruby
 
-* [irobayna/stupidedi](https://github.com/irobayna/stupidedi) ⭐ 293 | 🐛 30 | 🌐 Ruby | 📅 2026-09-16 - Ruby API for parsing and generating ASC X12 EDI transactions.
+* [irobayna/stupidedi](https://github.com/irobayna/stupidedi) ⭐ 294 | 🐛 30 | 🌐 Ruby | 📅 2026-09-16 - Ruby API for parsing and generating ASC X12 EDI transactions.
 * [tcd/eddy](https://github.com/tcd/eddy) ⭐ 7 | 🐛 0 | 🌐 Ruby | 📅 2020-07-09 - 🧨 EDI toolkit (WIP)
 * [ConsultingMD/ediot](https://github.com/ConsultingMD/ediot) ⭐ 4 | 🐛 1 | 🌐 Ruby | 📅 2023-10-03 - (Ruby) Electronic Data Interexchange Open Transformer (transforms EDI-834 into CSV)
 * [greasysock/CahasEDI-Dashboard](https://github.com/greasysock/CahasEDI-Dashboard) ⭐ 4 | 🐛 0 | 🌐 CSS | 📅 2019-04-10 - User interface for CahasEDI-Core built on rails.
@@ -67,10 +67,10 @@ List of EDI Github Resources. Pull Requests are Welcome!
 
 ### Golang
 
-* [jf-tech/omniparser](https://github.com/jf-tech/omniparser) ⭐ 1,085 | 🐛 1 | 🌐 Go | 📅 2026-10-11 - omniparser is a native Golang ETL parser that ingests input data of various
+* [jf-tech/omniparser](https://github.com/jf-tech/omniparser) ⭐ 1,084 | 🐛 0 | 🌐 Go | 📅 2026-11-27 - omniparser is a native Golang ETL parser that ingests input data of various
   formats (CSV, txt, fixed length/width, XML, EDI/X12/EDIFACT, JSON, and custom formats) in streaming fashion and transforms data into desired
-  JSON output based on a schema written in JSON. See [EDI](https://github.com/jf-tech/omniparser/blob/master/doc/edi_in_depth.md) ⭐ 1,085 | 🐛 1 | 🌐 Go | 📅 2026-10-11 and
-  [EDI readers](https://github.com/jf-tech/omniparser/blob/master/doc/programmability.md#full-edi-reader) ⭐ 1,085 | 🐛 1 | 🌐 Go | 📅 2026-10-11 for more usage details.
+  JSON output based on a schema written in JSON. See [EDI](https://github.com/jf-tech/omniparser/blob/master/doc/edi_in_depth.md) ⭐ 1,084 | 🐛 0 | 🌐 Go | 📅 2026-11-27 and
+  [EDI readers](https://github.com/jf-tech/omniparser/blob/master/doc/programmability.md#full-edi-reader) ⭐ 1,084 | 🐛 0 | 🌐 Go | 📅 2026-11-27 for more usage details.
 * [moov-io/x12](https://github.com/moov-io/x12) ⭐ 23 | 🐛 4 | 🌐 Go | 📅 2026-11-25 - ASC X12 standards reader/writer
 
 ## CLI utilities
@@ -84,8 +84,8 @@ List of EDI Github Resources. Pull Requests are Welcome!
 
 ## Systems or Paid Services
 
-* [Odoo](https://github.com/odoo/odoo) ⭐ 56,154 | 🐛 11,329 | 🌐 Python | 📅 2026-11-27 - Odoo. Open Source Apps To Grow Your Business.
-* [nextgenhealthcare](https://github.com/nextgenhealthcare/connect) ⭐ 1,221 | 🐛 411 | 🌐 Java | 📅 2026-09-17 - The swiss army knife of healthcare integration.
+* [Odoo](https://github.com/odoo/odoo) ⭐ 56,173 | 🐛 11,343 | 🌐 Python | 📅 2026-11-28 - Odoo. Open Source Apps To Grow Your Business.
+* [nextgenhealthcare](https://github.com/nextgenhealthcare/connect) ⭐ 1,220 | 🐛 411 | 🌐 Java | 📅 2026-09-17 - The swiss army knife of healthcare integration.
 * [blueseerERP/blueseer](https://github.com/blueseerERP/blueseer) ⭐ 177 | 🐛 8 | 🌐 Java | 📅 2026-11-13 - A Free ERP and EDI solution for the manufacturing community.
 * [OCA/edi](https://github.com/OCA/edi) ⭐ 151 | 🐛 68 | 🌐 Python | 📅 2026-11-27 - EDI Modules for Ooda
 * [BerryWorksSoftware/edireader](https://github.com/BerryWorksSoftware/edireader) ⭐ 142 | 🐛 13 | 🌐 Java | 📅 2026-10-14 - EDIReader is a Java package for parsing business documents structured according to EDI standards. It supports the SAX and JAXP interfaces defined for XML, making it suitable for use in any XML-based system that allows the configuration of a custom SAX parser.
@@ -142,4 +142,4 @@ List of EDI Github Resources. Pull Requests are Welcome!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

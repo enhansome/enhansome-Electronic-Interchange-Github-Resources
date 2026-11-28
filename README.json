@@ -21,7 +21,7 @@
                 "open_issues": 35,
                 "owner": "smooks",
                 "repo": "smooks",
-                "stars": 422,
+                "stars": 421,
                 "topics": [
                   "analytics",
                   "chunking",
@@ -759,8 +759,8 @@
                 "id": 1218533782,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-12T19:59:23Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-28T16:05:39Z",
+                "open_issues": 1,
                 "owner": "cosyte",
                 "repo": "x12",
                 "stars": 5,
@@ -803,7 +803,7 @@
                 "open_issues": 30,
                 "owner": "kputnam",
                 "repo": "stupidedi",
-                "stars": 293,
+                "stars": 294,
                 "topics": [
                   "edi",
                   "grammar",
@@ -932,11 +932,11 @@
                 "id": 288033984,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-10-11T19:36:24Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-27T23:01:38Z",
+                "open_issues": 0,
                 "owner": "jf-tech",
                 "repo": "omniparser",
-                "stars": 1085,
+                "stars": 1084,
                 "topics": [
                   "codeless",
                   "csv",
@@ -1171,11 +1171,11 @@
             "id": 19745004,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T17:08:03Z",
-            "open_issues": 11329,
+            "last_commit": "2026-11-28T16:10:51Z",
+            "open_issues": 11343,
             "owner": "odoo",
             "repo": "odoo",
-            "stars": 56154,
+            "stars": 56173,
             "topics": [
               "apps",
               "business",
@@ -1204,7 +1204,7 @@
             "open_issues": 411,
             "owner": "nextgenhealthcare",
             "repo": "connect",
-            "stars": 1221,
+            "stars": 1220,
             "topics": [
               "healthcare",
               "hl7",
@@ -1887,7 +1887,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T17:27:53.389Z",
+    "last_updated": "2026-11-28T16:11:03.367Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of EDI (Mostly) Github Resources",
